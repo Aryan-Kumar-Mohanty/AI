@@ -1,0 +1,10 @@
+import numpy as np
+matrix1 = np.array([[1, 2],[3,4]])
+matrix2 = np.array([[4, 5],[5,6]])
+result = np.dot(matrix1, matrix2)
+print("Matrix1:")
+print(matrix1)
+print("Matrix2:")
+print(matrix2)
+print("Result of the matrix multiplication:")
+print(result)
